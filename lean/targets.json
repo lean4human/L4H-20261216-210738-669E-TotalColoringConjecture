@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-210738-669E-TotalColoringConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6cc31ebc02bb10fb1da2fa42b5d6f74a072b04043e04f047ebc92c6b7a7c43fe",
+      "source": {
+        "revision": "8dae764c583013ae846c54f8e76da5e73dbd17ce",
+        "path": "README.md",
+        "sha256": "89929dcefe3f194f74c315f55d7739eed1c2914a61053beacd6f92223fe48f18",
+        "authors": [
+          "Mehdi Behzad"
+        ],
+        "locator": "Dalal, McDonald and Shan, arXiv:2405.07382v1, Introduction, Conjecture 1, p. 1. Historical locator: Behzad, Ph.D. thesis (1965), Conjecture 1, p. 44.",
+        "prior_credit": "Behzad’s dissertation is the earliest located source. Vizing discussed total coloring in 1968. Chen, Folz and Shan proved the conjectured bound for sufficiently large graphs under an additional maximum-degree hypothesis."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every finite simple graph $G$ admit a total coloring with at most $\\Delta(G)+2$ colors? Equivalently, does its total chromatic number satisfy $\\chi''(G) \\le \\Delta(G)+2$?",
+          "title": "Total Coloring Conjecture",
+          "value": "A fixed statement lets a proof supply one palette for all three adjacency and incidence conditions, or lets a counterexample establish that no palette of the proposed size works."
+        },
+        "zh": {
+          "statement": "任意有限简单图 $G$ 是否都存在使用至多 $\\Delta(G)+2$ 种颜色的全染色？等价地，其全色数是否满足 $\\chi''(G) \\le \\Delta(G)+2$？",
+          "title": "全染色猜想",
+          "value": "同一固定命题要求用同一颜色集合满足三类邻接或关联约束。反例需证明给定颜色数下始终无法完成全染色。"
+        }
+      }
+    }
+  }
 }
